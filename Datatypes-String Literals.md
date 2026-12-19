@@ -10,6 +10,24 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+
+```python
+# Datatypes - Read and Print a String in Python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+```
+
 ## Output
 
+
+```text
+Enter a string: Neil Armstrong stepped on the moon
+Neil Armstrong stepped on the moon
+```
+
+![Output Screenshot](./screenshots/Question-5.png)
+
 ## Result
+
+
+Thus, the Python program to read a string from the user and print it was executed successfully.
